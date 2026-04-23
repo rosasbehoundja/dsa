@@ -1,0 +1,12 @@
+# IDEs
+.idea/
+.vscode/
+
+# Env files
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
